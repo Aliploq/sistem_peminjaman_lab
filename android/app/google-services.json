@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "76639101681",
+    "project_id": "silab-uim-yogyakarta",
+    "storage_bucket": "silab-uim-yogyakarta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76639101681:android:7be58b0d54bcb38c8b7f50",
+        "android_client_info": {
+          "package_name": "com.example.silab_uim_c"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACCpQPFQSzEyTTSRtUNuAhOu5O1RngQBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
